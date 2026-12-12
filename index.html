@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d28">
+  <meta name="description" content="Un pequeño universo lleno de detalles para Karina.">
+  <title>Un pequeño universo para Karina ✨</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="nebula nebula-one"></div>
+    <div class="nebula nebula-two"></div>
+    <div id="stars"></div>
+    <div class="shooting-star"></div>
+  </div>
+
+  <!-- Pantalla inicial: el clic permite solicitar la reproducción de audio. -->
+  <section class="intro-screen" id="introScreen">
+    <div class="intro-content">
+      <p class="eyebrow">UN DETALLE HECHO CON CARIÑO</p>
+      <div class="intro-moon">☾</div>
+      <h1>Un pequeño<br><span>universo</span> para ti</h1>
+      <p class="intro-copy">Hay algo bonito esperándote aquí...</p>
+      <button class="enter-button" id="enterButton">
+        <span class="enter-icon">✦</span>
+        Toca para descubrirlo
+      </button>
+      <p class="intro-footnote">Prepara un ratito para ti ✨</p>
+    </div>
+  </section>
+
+  <main class="hidden" id="mainContent">
+    <section class="universe" aria-label="Universo interactivo">
+      <header class="topline">
+        <span>✦ UN UNIVERSO PEQUEÑO</span>
+        <span>PARA KARINA</span>
+      </header>
+
+      <div class="universe-heading">
+        <p class="eyebrow">MIRA CON ATENCIÓN</p>
+        <h2>Hay estrellas que<br><span>guardan detalles.</span></h2>
+        <p>Toca las estrellas y descubre lo que esconden.</p>
+      </div>
+
+      <div class="constellation" id="constellation" aria-label="Estrellas interactivas">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="planet"><span>✧</span></div>
+        <button class="star-point star-a" data-message="Que nunca te falten motivos para sonreír, incluso en los días más normales." aria-label="Descubrir estrella uno">✦</button>
+        <button class="star-point star-b" data-message="Hay personas que hacen más bonito un instante sin siquiera darse cuenta." aria-label="Descubrir estrella dos">✧</button>
+        <button class="star-point star-c" data-message="Ojalá siempre encuentres algo bonito en los pequeños detalles." aria-label="Descubrir estrella tres">✦</button>
+        <button class="star-point star-d" data-message="Este rinconcito existe solo para compartirte un poquito de buena energía." aria-label="Descubrir estrella cuatro">✧</button>
+        <button class="star-point star-e" data-message="Y si hoy nadie te lo ha dicho: espero que tengas un día muy bonito." aria-label="Descubrir estrella cinco">✦</button>
+        <span class="constellation-label">un detalle a la vez</span>
+      </div>
+
+      <section class="music-section" aria-label="Canción dedicada">
+        <p class="eyebrow">UNA CANCIÓN PARA ESTE MOMENTO</p>
+        <div class="music-card">
+          <div class="music-art">♫</div>
+          <div class="music-copy">
+            <strong>Brillas</strong>
+            <span>León Larregui</span>
+            <small id="musicStatus">La música acompaña este pequeño universo.</small>
+          </div>
+          <button class="music-toggle" id="musicToggle" type="button" aria-label="Mostrar reproductor">♫</button>
+        </div>
+        <div class="youtube-wrap hidden" id="youtubeWrap">
+          <iframe
+            id="youtubeFrame"
+            title="Brillas - León Larregui"
+            width="100%"
+            height="180"
+            src=""
+            allow="autoplay; encrypted-media; picture-in-picture"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+          <p class="player-note">La canción se reproduce desde YouTube. Su disponibilidad y los anuncios dependen de YouTube.</p>
+        </div>
+      </section>
+
+      <section class="letter-area">
+        <p class="eyebrow">UNA ÚLTIMA PEQUEÑA SORPRESA</p>
+        <button class="letter-button" id="letterButton" type="button" aria-expanded="false">
+          <span class="envelope">✉</span>
+          <span>Abrir una pequeña nota</span>
+          <span class="arrow">↓</span>
+        </button>
+        <article class="letter hidden" id="letter">
+          <div class="letter-sparkle">✧</div>
+          <p>Hola, Karina:</p>
+          <p>No siempre hace falta una ocasión especial para tener un detalle. A veces basta con encontrar una canción, pensar en alguien y querer compartir un momento bonito.</p>
+          <p>Así que hice este pequeño universo con la esperanza de regalarte una sonrisa. Espero que te guste y que tu día tenga muchas cosas bonitas.</p>
+          <p class="signoff">Con cariño,<br><span>alguien que te desea lo mejor ✨</span></p>
+        </article>
+      </section>
+
+      <footer>Hecho con un poquito de imaginación <span>✦</span></footer>
+    </section>
+  </main>
+
+  <div class="message-modal hidden" id="messageModal" role="dialog" aria-modal="true" aria-labelledby="modalText">
+    <div class="modal-card">
+      <button class="close-modal" id="closeModal" aria-label="Cerrar">×</button>
+      <span class="modal-star">✧</span>
+      <p id="modalText"></p>
+      <span class="modal-caption">UN PEQUEÑO DETALLE PARA TI</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
